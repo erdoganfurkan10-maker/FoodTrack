@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="FoodTrack">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ddb15a">
+<title>FoodTrack®</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png?v=2">
+<link rel="icon" href="icons/icon-192.png?v=2">
+<link rel="stylesheet" href="style.css?v=24">
+</head>
+<body data-cards="a">
+<div id="splash" aria-hidden="true"><div class="splash-box"><img class="splash-icon" src="icons/icon-512.png?v=2" alt=""><h1 class="splash-logo">FoodTrack<span class="reg">®</span></h1></div></div>
+
+<header class="top">
+  <h1>FoodTrack<span class="reg">®</span></h1>
+  <span class="top-r">
+    <span class="top-sub" id="topSub"></span>
+    <button class="minir" id="mini" aria-label="Halkaya dön" tabindex="-1">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring-track" cx="60" cy="60" r="46"/><circle class="ring-fg" id="miniFg" cx="60" cy="60" r="46" transform="rotate(-90 60 60)"/></svg>
+    </button>
+  </span>
+</header>
+
+<main>
+  <!-- BUGÜN -->
+  <section class="view" id="v-bugun">
+    <div class="hero">
+      <div class="slides" id="slides">
+        <div class="slide">
+          <div class="ringbox" id="ringbox">
+            <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+              <g class="pz" id="pz" aria-hidden="true">
+                <circle class="pz-sauce" cx="60" cy="60" r="45"/>
+                <circle class="pz-cheese" cx="60" cy="60" r="42.5"/>
+                <g class="pz-cuts"><line x1="60" y1="60" x2="72.7" y2="18.9"/><line x1="60" y1="60" x2="101.9" y2="50.5"/><line x1="60" y1="60" x2="89.2" y2="91.5"/><line x1="60" y1="60" x2="47.3" y2="101.1"/><line x1="60" y1="60" x2="18.1" y2="69.5"/><line x1="60" y1="60" x2="30.8" y2="28.5"/></g>
+                <g class="pz-pep"><circle cx="69.3" cy="50.5" r="3.6"/><circle cx="73.7" cy="37.2" r="3.6"/><circle cx="82.5" cy="46.7" r="3.6"/><circle cx="85.1" cy="36.8" r="3.6"/><circle cx="78.1" cy="61.6" r="3.6"/><circle cx="85.5" cy="76.2" r="3.6"/><circle cx="95.5" cy="61.7" r="3.6"/><circle cx="64.4" cy="75.3" r="3.6"/><circle cx="72.7" cy="84.3" r="3.6"/><circle cx="61.0" cy="84.6" r="3.6"/><circle cx="66.4" cy="94.6" r="3.6"/><circle cx="49.5" cy="72.6" r="3.6"/><circle cx="33.8" cy="75.1" r="3.6"/><circle cx="41.2" cy="89.5" r="3.6"/><circle cx="47.5" cy="55.6" r="3.6"/><circle cx="33.2" cy="59.0" r="3.6"/><circle cx="37.4" cy="46.6" r="3.6"/><circle cx="24.5" cy="47.9" r="3.6"/><circle cx="52.6" cy="43.5" r="3.6"/><circle cx="61.2" cy="30.7" r="3.6"/><circle cx="45.6" cy="28.4" r="3.6"/></g>
+                <g class="pz-basil"><ellipse cx="79.0" cy="52.4" rx="2.6" ry="1.3" transform="rotate(107 79.0 52.4)"/><ellipse cx="75.3" cy="45.8" rx="2.6" ry="1.3" transform="rotate(23 75.3 45.8)"/><ellipse cx="76.3" cy="72.8" rx="2.6" ry="1.3" transform="rotate(12 76.3 72.8)"/><ellipse cx="72.3" cy="78.4" rx="2.6" ry="1.3" transform="rotate(95 72.3 78.4)"/><ellipse cx="32.8" cy="70.9" rx="2.6" ry="1.3" transform="rotate(149 32.8 70.9)"/><ellipse cx="37.2" cy="81.1" rx="2.6" ry="1.3" transform="rotate(92 37.2 81.1)"/><ellipse cx="36.6" cy="61.6" rx="2.6" ry="1.3" transform="rotate(30 36.6 61.6)"/><ellipse cx="63.0" cy="39.3" rx="2.6" ry="1.3" transform="rotate(87 63.0 39.3)"/></g>
+              </g>
+              <circle class="ring-track" cx="60" cy="60" r="48"/>
+              <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="48" transform="rotate(-90 60 60)"/>
+              <g class="ring-tip" id="ringTip"><circle cx="60" cy="12" r="3.4"/></g>
+            </svg>
+            <div class="ring-text">
+              <span class="ring-v" id="ringVal">0</span>
+              <span class="ring-k">kcal</span>
+              <span class="ring-u"><span class="ring-ul" id="ringLeftL">kalan</span><b id="ringLeft">0</b><span class="ring-sl">/</span><span id="ringTgt">0</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="macro" id="macro">
+            <div class="mrow m-kh"><div class="mtop"><span class="ml">Karbonhidrat</span><span class="mpct"><span id="mKhP">0</span>%</span></div><div class="mval"><b id="mKh">0</b><span>g</span></div><div class="mtrack"><span id="mKhB"></span></div></div>
+            <div class="mrow m-yg"><div class="mtop"><span class="ml">Yağ</span><span class="mpct"><span id="mYgP">0</span>%</span></div><div class="mval"><b id="mYg">0</b><span>g</span></div><div class="mtrack"><span id="mYgB"></span></div></div>
+            <div class="mrow m-p"><div class="mtop"><span class="ml">Protein</span><span class="mpct"><span id="mPP">0</span>%</span></div><div class="mval"><b id="mP">0</b><span>g</span></div><div class="mtrack"><span id="mPB"></span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i></div>
+    </div>
+
+    <div class="sug" id="sugGrid"></div>
+    <button class="more" id="moreBtn"><span>Diğer yiyecekler</span><i aria-hidden="true"></i></button>
+
+    <hr class="rule">
+    <div class="sec-head"><h2>Bugün yediklerim</h2></div>
+    <ul class="hist scrolly" id="todayList"></ul>
+  </section>
+
+  <!-- TÜM YİYECEKLER (ana sayfadaki "Diğer yiyecekler") -->
+  <section class="view" id="v-tum" hidden>
+    <button class="back" id="tumBack"><span id="tumBackL">Bugün</span></button>
+    <div class="sug all" id="allGrid"></div>
+  </section>
+
+  <!-- LİSTEM: tüm yiyecekler, dokununca bilgi -->
+  <section class="view" id="v-liste" hidden>
+    <button class="addbtn" id="goAdd" type="button"><span>Ekle</span><b aria-hidden="true">+</b></button>
+    <div class="sug all" id="listGrid"></div>
+  </section>
+
+  <!-- EKLE: listeye yeni yiyecek -->
+  <section class="view" id="v-ekle" hidden>
+    <button class="back" id="ekleBack" type="button"><span>Listem</span></button>
+    <form class="nf" id="nfForm" autocomplete="off">
+      <label class="box name">Ad<input id="nfName" required placeholder="örn. Mantı"></label>
+      <div class="nf-l">Kategori</div>
+      <div class="catpick" id="nfCat"></div>
+      <div class="nf-l">Ölçü</div>
+      <div class="unitpick" id="nfUnit"></div>
+      <div class="trio">
+        <label><span class="tl">1 <span class="u-l">porsiyon</span> kaç gram</span><input id="nfG" type="number" inputmode="numeric" placeholder="–"></label>
+        <label><span class="tl">1 <span class="u-l">porsiyon</span> kaç kcal</span><input id="nfKcal" type="number" inputmode="numeric" placeholder="–"></label>
+        <label><span class="tl">100 g kaç kcal</span><input id="nf100" type="number" inputmode="numeric" placeholder="–"></label>
+      </div>
+      <details class="calc" id="nfCalc">
+        <summary>Malzemeleri seç</summary>
+        <ul class="ing" id="ingList"></ul>
+        <div class="ing-add"><select id="ingPick" aria-label="Malzeme seç"></select><button type="button" class="opt" id="ingAdd">Ekle</button></div>
+        <div class="trio one"><label><span class="tl">Kaç <span class="u-l">porsiyon</span> çıkıyor</span><input id="nfServ" type="number" inputmode="numeric" value="1" min="1"></label></div>
+        <p class="nf-total">1 <span class="u-l">porsiyon</span> <b id="nfPer">0</b> kcal</p>
+      </details>
+      <button class="btn" type="submit" id="nfSave">Listeme ekle</button>
+      <p class="status" id="nfStatus" role="status"></p>
+    </form>
+  </section>
+
+  <!-- AYARLAR -->
+  <section class="view" id="v-ayar" hidden>
+    <h2>Kişisel bilgiler</h2>
+    <div class="num">
+      <label class="box">Boy (cm)<input id="pBoy" type="number" inputmode="numeric" placeholder="–"></label>
+      <label class="box">Kilo (kg)<input id="pKg" type="number" inputmode="decimal" step="0.1" placeholder="–"></label>
+      <label class="box">Yaş<input id="pYas" type="number" inputmode="numeric" placeholder="–"></label>
+      <div class="box">Cinsiyet<div class="sex" id="pSex"><button type="button" data-s="e">Erkek</button><button type="button" data-s="k">Kadın</button></div></div>
+    </div>
+    <hr class="rule">
+    <h2>Hedef</h2>
+    <div class="num">
+      <label class="box">Günlük hedef (kcal)<input id="sGoal" type="number" inputmode="numeric"></label>
+    </div>
+    <hr class="rule">
+    <h2>Yiyecek kalorileri</h2>
+    <ul class="foods scrolly" id="foodList"></ul>
+    <hr class="rule">
+    <details class="backup">
+      <summary>Yedek</summary>
+      <div class="row">
+        <button class="opt" id="exportBtn">Dışa aktar</button>
+        <label class="opt filebtn">İçe aktar<input type="file" id="importIn" accept="application/json" hidden></label>
+      </div>
+      <p class="muted small">Veriler sadece bu cihazda. Uygulamayı ana ekrandan silmek veriyi de siler.</p>
+    </details>
+  </section>
+</main>
+
+<nav class="tabs" id="tabs">
+  <span class="ind" id="tabInd" aria-hidden="true"></span>
+  <button data-tab="bugun" aria-current="page">Bugün</button>
+  <button data-tab="liste">Listem</button>
+  <button data-tab="ayar">Ayarlar</button>
+</nav>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sh-card card" id="shCard" role="dialog" aria-modal="true" aria-labelledby="shName">
+    <div class="sh-top"><span class="sh-name cn" id="shName"></span><button class="sh-x" id="shClose" aria-label="Kapat">×</button></div>
+    <dl class="sh-info" id="shInfo" hidden></dl>
+    <div class="seg sh-mode" id="shMode" hidden><button type="button" data-m="p">Porsiyon</button><button type="button" data-m="g">Gram</button></div>
+    <div class="sh-amt">
+      <button class="sh-step minus" data-step="-0.5" aria-label="Azalt"></button>
+      <label class="sh-q"><input id="shIn" type="number" inputmode="numeric" aria-label="Gram" hidden><b id="shQ">1</b><span id="shUnit"></span></label>
+      <button class="sh-step plus" data-step="0.5" aria-label="Artır"></button>
+    </div>
+    <div class="sh-chips" id="shChips"><button data-q="0.5">0,5</button><button data-q="1">1</button><button data-q="1.5">1,5</button><button data-q="2">2</button><button data-q="3">3</button></div>
+    <button class="sh-add" id="shAdd"><span>Ekle</span><span><b id="shK">0</b> kcal</span></button>
+  </div>
+</div>
+<div class="toast" id="toast" hidden><span id="toastTxt"></span><button id="toastBtn">Geri al</button></div>
+<div class="toast" id="updateToast" hidden><span>Yeni sürüm hazır</span><button id="updateBtn">Yenile</button></div>
+
+<script src="foods.js?v=24"></script>
+<script src="app.js?v=24"></script>
+</body>
+</html>
