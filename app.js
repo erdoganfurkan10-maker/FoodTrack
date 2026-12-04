@@ -21,7 +21,7 @@ const today = () => dkey(new Date());
 const addDays = (key, n) => { const [y, m, d] = key.split("-").map(Number); return dkey(new Date(y, m - 1, d + n)); };
 const daysBetween = (a, b) => Math.round((new Date(b + "T12:00") - new Date(a + "T12:00")) / 864e5);
 const r10 = x => Math.round(x / 10) * 10;
-const fmt = x => r10(x).toLocaleString("tr-TR");
+const fmt = x => Math.round(x).toLocaleString("tr-TR"); // tam sayı: düşük kalorili şeyler de (çay 2 kcal) halkaya birebir yansısın
 const qtxt = q => (q === 0.5 ? "yarım" : String(q).replace(".", ","));
 const bucket = (h = new Date().getHours()) => h >= 5 && h < 11 ? "s" : h < 16 ? "o" : h < 21 ? "a" : "g";
 const BUCKET_NAME = { s: "Sabah", o: "Öğle", a: "Akşam", g: "Ara / gece" };

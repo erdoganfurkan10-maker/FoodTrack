@@ -16,4 +16,4 @@ Sayfalar arası yana kaydırarak ya da alt menüde parmağı kaydırarak geçili
 Yiyecek veri tabanı `foods.js` içinde (kalori, gram, protein / karbonhidrat / yağ). Kayıtlar sadece cihazda (`localStorage`); uygulamayı ana ekrandan silmek veriyi de siler, Ayarlar → Yedek ile dışa aktar.
 
 ## Yeni sürüm yayınlarken
-`sw.js` içindeki `CACHE` adını artır (`foodtrack-v10` → `foodtrack-v11`). Telefonda "Yeni sürüm hazır → Yenile" bildirimi çıkar.
+`sw.js` içindeki `CACHE` adını artır (`foodtrack-v11` → `foodtrack-v12`). Telefonda "Yeni sürüm hazır → Yenile" bildirimi çıkar.

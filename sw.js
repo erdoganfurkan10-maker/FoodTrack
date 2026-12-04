@@ -1,6 +1,6 @@
 // FoodTrack service worker — uygulama dosyalarını önbellekte tutar, internetsiz açılışı sağlar.
 // Yeni sürüm yayınlarken CACHE adını değiştir: telefon "Yeni sürüm hazır" bildirimi gösterir.
-const CACHE = "foodtrack-v10";
+const CACHE = "foodtrack-v11";
 const SHELL = ["./", "index.html", "style.css", "foods.js", "app.js", "manifest.webmanifest", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); });
